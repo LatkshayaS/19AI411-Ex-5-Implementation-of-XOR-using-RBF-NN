@@ -114,7 +114,7 @@ print(f"Input:{np.array([1, 1])}, Predicted: {predict_matrix(np.array([1, 1]), w
 
 
 
-<H1>Result:</H1>
+<H1>RESULT:</H1>
 Thus , a Radial Basis Function Neural Network is implemented to classify XOR data.
 
 
